@@ -1,3 +1,5 @@
-Bienvenidos a la WIKI del GEEK
+## Bienvenidos a la WIKI del GEEK
+
+### Indice
 
 [- Guía Rápida](#)
