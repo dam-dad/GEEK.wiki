@@ -7,6 +7,6 @@ En este documento se redactarán todas las explicaciones que conciernen a los el
 ## Índice
 
 1. [Introducción](#introduccion)
-2. 
+2. [Funciones Básicas de la Aplicación](#funcBasicas)
 
-### 
+### Funciones Básicas de la Aplicación <a name="funcBasicas">
