@@ -1,3 +1,12 @@
 ## Manual de Usuario
 
-Esto es el Manual de Usuario
+### Introducción <a name="introduccion">
+
+En este documento se redactarán todas las explicaciones que conciernen a los elementos y la instalación de la aplicación GEEK.
+
+## Índice
+
+1. [Introducción](#introduccion)
+2. 
+
+### 
