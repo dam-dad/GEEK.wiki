@@ -2,4 +2,4 @@
 
 ### Indice
 
-[- Guía Rápida](#)
+[- Guía Rápida](https://github.com/dam-dad/GEEK/wiki/)
