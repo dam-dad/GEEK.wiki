@@ -2,4 +2,4 @@
 
 ### Índice
 
-[- Guía Rápida](https://github.com/dam-dad/GEEK/wiki/Gu%C3%ADa-R%C3%A1pida)
+[- Manual de Usuario](https://github.com/dam-dad/GEEK/wiki/Manual-de-Usuario)
