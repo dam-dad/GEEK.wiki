@@ -1,5 +1,5 @@
 ## Bienvenidos a la WIKI del GEEK
 
-### Indice
+### Índice
 
-[- Guía Rápida](https://github.com/dam-dad/GEEK/wiki/)
+[- Guía Rápida](https://github.com/dam-dad/GEEK/wiki/Gu%C3%ADa-R%C3%A1pida)
