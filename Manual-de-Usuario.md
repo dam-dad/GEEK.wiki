@@ -18,9 +18,9 @@ En este documento se redactarán todas las explicaciones que conciernen a los el
 En el caso de que ya tengamos una cuenta, tendremos que introducir el nombre de usuario y la contraseña con la que nos hemos registrado y pulsar el botón _Acceder_. 
 
 **- Registro:<a name="registro">** Será dentro de esta interfaz donde crearemos nuestra cuenta, ya sea la primera vez que usamos esta aplicación o queremos crearnos una nueva cuenta. Dentro de la misma nos encontraremos con 3 cuadros de texto.<br/><br/>
-    _- Nombre:_ Este es el nombre que se visualizará es su perfil de usuario.<br/>
-    _- Nombre de Usuario:<a name="nombreusuario">_ Es el nombre con el que tendrá que iniciar sesión y otros usuarios los podrán buscar dentro de la aplicación.<br/>
-    _- Contraseña:_ Registrará la clave de acceso con la que podrá iniciar sesión junto con su [Nombre de Usuario](#nombreusuario).<br/>
+    *_Nombre:_ Este es el nombre que se visualizará es su perfil de usuario.<br/>
+    *_Nombre de Usuario:<a name="nombreusuario">_ Es el nombre con el que tendrá que iniciar sesión y otros usuarios los podrán buscar dentro de la aplicación.<br/>
+    *_Contraseña:_ Registrará la clave de acceso con la que podrá iniciar sesión junto con su [Nombre de Usuario](#nombreusuario).<br/>
 
 ***
 
