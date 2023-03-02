@@ -16,3 +16,4 @@ En este documento se redactarán todas las explicaciones que conciernen a los el
 Las funciones básicas van aquí.
 
 ***
+*** Login:** En esta pestaña podremos iniciar sesión dentro de la aplicación, siempre y cuando tengamos una cuenta ya creada. Si es la primera vez que estamos usando esta aplicación tendremos que crearnos una cuenta. Para ello tendremos que dirigirnos al apartado [Registro](#).
