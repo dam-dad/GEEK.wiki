@@ -19,7 +19,7 @@ En el caso de que ya tengamos una cuenta, tendremos que introducir el nombre de 
 
 **- Registro:<a name="registro">** Será dentro de esta interfaz donde crearemos nuestra cuenta, ya sea la primera vez que usamos esta aplicación o queremos crearnos una nueva cuenta. Dentro de la misma nos encontraremos con 3 cuadros de texto.<br/><br/>
 &emsp;&emsp;&emsp;&emsp;_- Nombre:_ Este es el nombre que se visualizará es su perfil de usuario.<br/>
-&emsp;&emsp;&emsp;&emsp;_ - Nombre de Usuario:<a name="nombreusuario">_ Es el nombre con el que tendrá que iniciar sesión y otros usuarios los podrán buscar dentro de la aplicación.<br/>
+&emsp;&emsp;&emsp;&emsp;_- Nombre de Usuario:<a name="nombreusuario">_ Es el nombre con el que tendrá que iniciar sesión y otros usuarios los podrán buscar dentro de la aplicación.<br/>
 &emsp;&emsp;&emsp;&emsp;_- Contraseña:_ Registrará la clave de acceso con la que podrá iniciar sesión junto con su [Nombre de Usuario](#nombreusuario).<br/>
 
 ***
