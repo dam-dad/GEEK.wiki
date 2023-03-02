@@ -4,7 +4,6 @@
 
 1. [Introducción](#introduccion)
 2. [Funciones Básicas de la Aplicación](#funciones)
-3. [Solución de Problemas](#soluciones)
 
 ### Introducción <a name="introduccion">
 
@@ -15,11 +14,5 @@ En este documento se redactarán todas las explicaciones que conciernen a los el
 ### Funciones Básicas de la Aplicación <a name="funciones">
 
 Las funciones básicas van aquí.
-
-***
-
-### Solución de Problemas <a name="soluciones">
-
-La solución de los problemas va aquí.
 
 ***
