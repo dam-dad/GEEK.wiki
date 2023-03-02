@@ -1,4 +1,4 @@
-## Bienvenidos a la WIKI del GEEK
+## Bienvenidos a la WIKI de GEEK
 
 ### Índice
 
