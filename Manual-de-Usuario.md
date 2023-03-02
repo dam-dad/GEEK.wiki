@@ -11,7 +11,7 @@
 &emsp;&emsp;[Constraseña](#password)<br/>
 &emsp;[Interfaz Principal](#main)<br/>
 &emsp;&emsp;[Columna de Usuario](#usercolumn)<br/>
-&emsp;&emsp;&emsp;&emsp;[Edición del Perfil](#useredit)<br/>
+&emsp;&emsp;&emsp;&emsp;[Edición del Perfil](#useredition)<br/>
 &emsp;&emsp;&emsp;&emsp;[Información del Usuario](#userinformation)<br/>
 &emsp;&emsp;&emsp;&emsp;[Listado de Posts](#userposts)<br/>
 &emsp;&emsp;[Timeline](#timeline)<br/>
