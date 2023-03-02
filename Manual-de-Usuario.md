@@ -12,7 +12,14 @@
 &emsp;[Interfaz Principal](#main)<br/>
 &emsp;&emsp;[Columna de Usuario](#usercolumn)<br/>
 &emsp;&emsp;&emsp;&emsp;[Edición del Perfil](#useredit)<br/>
-&emsp;&emsp;&emsp;&emsp;[]()
+&emsp;&emsp;&emsp;&emsp;[Información del Usuario](#userinformation)<br/>
+&emsp;&emsp;&emsp;&emsp;[Listado de Posts](#userposts)<br/>
+&emsp;&emsp;[Timeline](#timeline)<br/>
+&emsp;&emsp;[Columna de Búsqueda](#searchcolumn)<br/>
+&emsp;&emsp;&emsp;&emsp;[Barra de Búsqueda](#searchbar)<br/>
+&emsp;&emsp;&emsp;&emsp;[Desplegable de Filtros](#filtros)<br/>
+&emsp;&emsp;&emsp;&emsp;[Listado de Posts](#searchlist)<br/>
+&emsp;&emsp;[Barra de Menú](#menu)<br/>
 3. [Soluciones a Problemas Típicos](#soluciones)
 
 ### Introducción <a name="introduccion">
