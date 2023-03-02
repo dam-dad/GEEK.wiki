@@ -4,24 +4,24 @@
 
 1. [Introducción](#introduccion)
 2. [Funciones Básicas de la Aplicación](#funciones)<br/>
-&emsp;[Login](#login)<br/>
-&emsp;[Registro](#registro)<br/>
-&emsp;&emsp;[Nombre](#nombre)<br/>
-&emsp;&emsp;[Nombre de Usuario](#nombreusuario)<br/>
-&emsp;&emsp;[Constraseña](#password)<br/>
-&emsp;[Interfaz Principal](#main)<br/>
-&emsp;&emsp;[Columna de Usuario](#usercolumn)<br/>
-&emsp;&emsp;&emsp;&emsp;[Edición del Perfil](#useredition)<br/>
-&emsp;&emsp;&emsp;&emsp;[Información del Usuario](#userinformation)<br/>
-&emsp;&emsp;&emsp;&emsp;[Listado de Posts](#userposts)<br/>
-&emsp;&emsp;[Timeline](#timeline)<br/>
-&emsp;&emsp;[Columna de Búsqueda](#searchcolumn)<br/>
-&emsp;&emsp;&emsp;&emsp;[Barra de Búsqueda](#searchbar)<br/>
-&emsp;&emsp;&emsp;&emsp;[Desplegable de Filtros](#filtros)<br/>
-&emsp;&emsp;&emsp;&emsp;[Listado de Posts](#searchlist)<br/>
-&emsp;&emsp;[Barra de Menú](#menu)<br/>
+&emsp;2.1 [Login](#login)<br/>
+&emsp;2.2 [Registro](#registro)<br/>
+&emsp;&emsp;2.2.1 [Nombre](#nombre)<br/>
+&emsp;&emsp;2.2.2 [Nombre de Usuario](#nombreusuario)<br/>
+&emsp;&emsp;2.2.3 [Constraseña](#password)<br/>
+&emsp;2.3 [Interfaz Principal](#main)<br/>
+&emsp;&emsp;2.3.1 [Columna de Usuario](#usercolumn)<br/>
+&emsp;&emsp;&emsp;&emsp;2.3.1.1 [Edición del Perfil](#useredition)<br/>
+&emsp;&emsp;&emsp;&emsp;2.3.1.2 [Información del Usuario](#userinformation)<br/>
+&emsp;&emsp;&emsp;&emsp;2.3.1.3 [Listado de Posts](#userposts)<br/>
+&emsp;&emsp;2.3.2 [Timeline](#timeline)<br/>
+&emsp;&emsp;2.3.3 [Columna de Búsqueda](#searchcolumn)<br/>
+&emsp;&emsp;&emsp;&emsp;2.3.3.1 [Barra de Búsqueda](#searchbar)<br/>
+&emsp;&emsp;&emsp;&emsp;2.3.3.2 [Desplegable de Filtros](#filtros)<br/>
+&emsp;&emsp;&emsp;&emsp;3.3.3.3 [Listado de Posts](#searchlist)<br/>
+&emsp;&emsp;2.3.4 [Barra de Menú](#menu)<br/>
 3. [Soluciones a Problemas Típicos](#soluciones)<br/>
-&emsp;[Fallo de Carga de Elementos de la Interfaz](#fallacarga)<br/>
+&emsp;3.1 [Fallo de Carga de Elementos de la Interfaz](#fallacarga)<br/>
 
 ### Introducción <a name="introduccion">
 
