@@ -22,6 +22,8 @@ En el caso de que ya tengamos una cuenta, tendremos que introducir el nombre de 
 &emsp;&emsp;_- Nombre de Usuario:<a name="nombreusuario">_ Es el nombre con el que tendrá que iniciar sesión y otros usuarios los podrán buscar dentro de la aplicación.<br/>
 &emsp;&emsp;_- Contraseña:_ Registrará la clave de acceso con la que podrá iniciar sesión junto con su [Nombre de Usuario](#nombreusuario).<br/>
 
+**- Interfaz Principal:** Una vez hallamos iniciado sesión podremos acc
+
 ***
 
 ### Soluciones de Problemas <a name="soluciones">
