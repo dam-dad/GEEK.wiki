@@ -20,7 +20,8 @@
 &emsp;&emsp;&emsp;&emsp;[Desplegable de Filtros](#filtros)<br/>
 &emsp;&emsp;&emsp;&emsp;[Listado de Posts](#searchlist)<br/>
 &emsp;&emsp;[Barra de Menú](#menu)<br/>
-3. [Soluciones a Problemas Típicos](#soluciones)
+3. [Soluciones a Problemas Típicos](#soluciones)<br/>
+&emsp;[Fallo de Carga de Elementos de la Interfaz](#fallacarga)<br/>
 
 ### Introducción <a name="introduccion">
 
