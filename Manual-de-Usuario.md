@@ -22,7 +22,13 @@ En el caso de que ya tengamos una cuenta, tendremos que introducir el nombre de 
 &emsp;&emsp;_- Nombre de Usuario:<a name="nombreusuario">_ Es el nombre con el que tendrá que iniciar sesión y otros usuarios los podrán buscar dentro de la aplicación.<br/>
 &emsp;&emsp;_- Contraseña:_ Registrará la clave de acceso con la que podrá iniciar sesión junto con su [Nombre de Usuario](#nombreusuario).<br/>
 
-**- Interfaz Principal:** Una vez hallamos iniciado sesión podremos acceder a la parte principal de la aplicación. Esta se divide en 3 partes diferentes: [Columna de Usuario](#usercolumn), [TimeLine](#timeline) y [Columna de Búsqueda](#searchcolumn).
+**- Interfaz Principal:<a name="main">** Una vez hallamos iniciado sesión podremos acceder a la parte principal de la aplicación. Esta se divide en 3 partes diferentes: [Columna de Usuario](#usercolumn), [TimeLine](#timeline) y [Columna de Búsqueda](#searchcolumn).
+
+&emsp;**- Columna de Usuario:<a name="usercolumn">** En esta parte de la [Interfaz Principal](#main) nos encontraremos con todo aquello que respecta a nuestro perfil de usuario dentro de la aplicación. En orden descendente nos encontramos con los siguientes elementos: [Edición del Perfil](#useredition), [Información del Usuario](#userinformation), [Listado de Posts](#userposts).
+
+&emsp;&emsp;_-Edición del Perfil:<a name="useredition">_ En esta parte de la sección, podremos abrir una nueva ventana donde podremos personalizar diferentes aspectos de nuestro perfil, como la imagen , por ejemplo.
+
+&emsp;&emsp;
 
 ***
 
