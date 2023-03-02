@@ -3,7 +3,16 @@
 ## Índice
 
 1. [Introducción](#introduccion)
-2. [Funciones Básicas de la Aplicación](#funciones)
+2. [Funciones Básicas de la Aplicación](#funciones)<br/>
+&emsp;[Login](#login)<br/>
+&emsp;[Registro](#registro)<br/>
+&emsp;&emsp;[Nombre](#nombre)<br/>
+&emsp;&emsp;[Nombre de Usuario](#nombreusuario)<br/>
+&emsp;&emsp;[Constraseña](#password)<br/>
+&emsp;[Interfaz Principal](#main)<br/>
+&emsp;&emsp;[Columna de Usuario](#usercolumn)<br/>
+&emsp;&emsp;&emsp;&emsp;[Edición del Perfil](#useredit)<br/>
+&emsp;&emsp;&emsp;&emsp;[]()
 3. [Soluciones a Problemas Típicos](#soluciones)
 
 ### Introducción <a name="introduccion">
@@ -18,22 +27,36 @@ En este documento se redactarán todas las explicaciones que conciernen a los el
 En el caso de que ya tengamos una cuenta, tendremos que introducir el nombre de usuario y la contraseña con la que nos hemos registrado y pulsar el botón _Acceder_. 
 
 **- Registro:<a name="registro">** Será dentro de esta interfaz donde crearemos nuestra cuenta, ya sea la primera vez que usamos esta aplicación o queremos crearnos una nueva cuenta. Dentro de la misma nos encontraremos con 3 cuadros de texto.<br/><br/>
-&emsp;&emsp;_- Nombre:_ Este es el nombre que se visualizará es su perfil de usuario.<br/>
+&emsp;&emsp;_- Nombre:<a name="nombre">_ Este es el nombre que se visualizará es su perfil de usuario.<br/>
 &emsp;&emsp;_- Nombre de Usuario:<a name="nombreusuario">_ Es el nombre con el que tendrá que iniciar sesión y otros usuarios los podrán buscar dentro de la aplicación.<br/>
-&emsp;&emsp;_- Contraseña:_ Registrará la clave de acceso con la que podrá iniciar sesión junto con su [Nombre de Usuario](#nombreusuario).<br/>
+&emsp;&emsp;_- Contraseña:<a name="password">_ Registrará la clave de acceso con la que podrá iniciar sesión junto con su [Nombre de Usuario](#nombreusuario).<br/>
 
-**- Interfaz Principal:<a name="main">** Una vez hallamos iniciado sesión podremos acceder a la parte principal de la aplicación. Esta se divide en 3 partes diferentes: [Columna de Usuario](#usercolumn), [TimeLine](#timeline) y [Columna de Búsqueda](#searchcolumn).
+**- Interfaz Principal:<a name="main">** Una vez hallamos iniciado sesión podremos acceder a la parte principal de la aplicación. Esta se divide en 3 partes diferentes: [Columna de Usuario](#usercolumn), [Timeline](#timeline) y [Columna de Búsqueda](#searchcolumn).
 
 &emsp;**- Columna de Usuario:<a name="usercolumn">** En esta parte de la [Interfaz Principal](#main) nos encontraremos con todo aquello que respecta a nuestro perfil de usuario dentro de la aplicación. En orden descendente nos encontramos con los siguientes elementos: [Edición del Perfil](#useredition), [Información del Usuario](#userinformation), [Listado de Posts](#userposts).
 
-&emsp;&emsp;_-Edición del Perfil:<a name="useredition">_ En esta parte de la sección, podremos abrir una nueva ventana donde podremos personalizar diferentes aspectos de nuestro perfil, como la imagen , por ejemplo.
+&emsp;&emsp;_- Edición del Perfil:<a name="useredition">_ En esta parte de la sección, podremos abrir una nueva ventana donde podremos personalizar diferentes aspectos de nuestro perfil, como la imagen , por ejemplo.
 
-&emsp;&emsp;
+&emsp;&emsp;_- Información del Usuario:<a name="userinformation">_ Dentro de esta parte de la sección nos encontramos con la información de nuestro perfil de usuario. Es en esta parte donde podremos ver el [nombre](#nombre) y el [nombre de usuario](#nombreusuario) precedido de una _@_.
+
+&emsp;&emsp;_- Listado de Posts:<a name="userposts">_ Esta es la parte inferior de la sección, en ella podemos ver un listado con los posts que habremos publicado con esta cuenta.
+
+&emsp;**- Timeline:<a name="timeline">** Dentro de esta sección podremos ver los posts publicados en la aplicación. Estos se visualizarán de forma que el que se encuentra más arriba, es el más reciente y el último el primero publicado.
+
+&emsp;**- Columna de Búsqueda:<a name="searchcolumn">** Dentro de esta sección nos encontramos con diferentes elementos, tales como la [barra de búsqueda](#searchbar), el [desplegable de filtros](#filtros) y el [listado de posts](#searchlist). Es dentro de esta parte de la aplicación donde se podrán realizar las búsquedas de usuarios o de temas dentro de la red social (filtros).
+
+&emsp;&emsp;_- Barra de Búsqueda:<a name="searchbar">_ Dentro de este elemento de la interfaz es donde podremos insertar el nombre de un usuario concreto que queramos visualizar. Al realizar la búsqueda se puede complementar con el uso del [desplegable de filtros](#filtros) y podremos visualizar los posts que cumplan las características de la búsqueda realizada.
+
+&emsp;&emsp;_- Desplegable de Filtros:<a name="filtros">_ Este elemento nos permitirá elegir uno de los filtros que se encuentran dentro de la aplicación, para poder realizar una búsqueda más concreta en conjunto con la [barra de búsqueda](#searchbar) o simplemente buscar los posts de un tema que nos interese.
+
+&emsp;&emsp;_- Listado de posts:<a name="searchlist">_ Es dentro de esta parte de la interfaz donde podremos visualizar los posts que cumplan las condiciones que se han establecido en los elementos [barra de búsqueda](#searchbar) y [listado de filtros](#filtros).
+
+&emsp;**- Barra de Menú:<a name="menu">** Situada en la parte superior de la interfaz no permite realizar diferentes acciones, como refrescar la página, crear un nuevo post y demás acciones.
 
 ***
 
-### Soluciones de Problemas <a name="soluciones">
+### Soluciones a Problemas Típicos<a name="soluciones">
 
-Las funciones básicas van aquí.
+**- Fallo de carga de elementos en la interfaz:<a name="fallacarga">** Si se da el caso, ya sea al iniciar sesión, tras crear un nuevo post o realizar cualquier otra acción, algunos de los elementos de la interfaz no cargan, se debe solucionar accediendo al [menú superior](#menu) -> Posts -> Refrescar Posts.
 
 ***
